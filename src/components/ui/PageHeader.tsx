@@ -1,0 +1,2 @@
+import type{ReactNode}from'react';
+export function PageHeader({title,description,action}:{title:string;description:string;action?:ReactNode}){return <div className="mb-7 flex flex-col justify-between gap-4 sm:flex-row sm:items-end"><div><h1 className="font-display text-2xl font-bold tracking-tight sm:text-3xl">{title}</h1><p className="mt-1 text-sm text-[var(--muted)]">{description}</p></div>{action}</div>}
